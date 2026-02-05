@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@babel/standalone@7.22.5/babel.min.js"></script>
+
+    <script>
+        const getMessage = () => {
+            const message = "Hello, Babel!";
+            document.getElementById('output').innerHTML = getMessage;
+        };
+    </script>
+</head>
+<body>
+
+    <div id="output"></div>
+    
+</body>
+</html>

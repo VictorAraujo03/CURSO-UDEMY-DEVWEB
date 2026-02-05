@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONST ES6</title>
+    <script src="https://unpkg.com/@babel/standalone@7.22.5/babel.min.js"></script>
+</head>
+<script>
+    const SERIE = "Stranger Things";
+    function x (){
+        const SERIE = "The Walking Dead";
+        console.log('dentro da função: ' + SERIE);
+    }
+
+    x() 
+
+    console.log('escopo global: ' + SERIE);
+</script>
+<body>
+    
+</body>
+</html>
